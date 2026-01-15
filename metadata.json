@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "organization": "Expo Community",
+  "date": "January 2026",
+  "abstract": "Comprehensive performance optimization guide for Expo and React Native applications, designed for AI agents and LLMs. Contains 30+ rules across 8 categories, prioritized by impact from critical (list rendering, image optimization) to incremental (native modules). Each rule includes detailed explanations, real-world examples comparing incorrect vs. correct implementations, and specific impact metrics to guide automated refactoring and code generation.",
+  "references": [
+    "https://docs.expo.dev",
+    "https://reactnative.dev",
+    "https://shopify.github.io/flash-list/",
+    "https://docs.swmansion.com/react-native-reanimated/",
+    "https://docs.expo.dev/router/introduction/",
+    "https://docs.expo.dev/versions/latest/sdk/image/",
+    "https://hermesengine.dev/"
+  ]
+}
